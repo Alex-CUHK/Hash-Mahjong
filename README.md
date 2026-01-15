@@ -5,12 +5,6 @@ You trigger a tiny transaction on **Arbitrum One**, take the **last 10 hex chara
 
 ---
 
-## Links (fill in)
-- Demo: <YOUR_DEMO_LINK>
-- Repo: <YOUR_REPO_LINK>
-
----
-
 ## What’s Onchain (and verifiable)
 - **Network:** Arbitrum One (`chainId: 42161`, `0xa4b1`)
 - **Play action:** Sends a small **native ETH transfer** on Arbitrum One
